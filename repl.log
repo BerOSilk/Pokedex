@@ -1,0 +1,10 @@
+
+> pokedex@1.0.0 dev
+> npx tsc & node dist/main.js
+
+Starting REPL...
+[1G[0JPokedex > [11Gcatch squirtle
+Throwing a Pokeball at squirtle...
+squirtle was caught!
+[1G[0JPokedex > [11Gexit
+Closing the Pokedex... Goodbye!
